@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>happy birthday alii sayangg</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #7b2cbf, #c77dff);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: normal;
+      margin-top: 0;
+      opacity: 0.9;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 25px;
+      margin-top: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .food {
+      font-size: 1.3rem;
+      margin-top: 10px;
+    }
+
+    .message {
+      font-size: 1.2rem;
+      line-height: 1.7;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: white;
+      color: #7b2cbf;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 40px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>happy 19th birthday</h1>
+    <h1>alii sayangg 💜</h1>
+    <h2>from: nadd</h2>
+
+    <div class="card">
+      <p class="message">
+        happy 19th birthday, alii! 💜
+        i hope this new chapter of your life is full of happiness, laughter, and beautiful moments.
+        you deserve so many good things in life.
+        <br><br>
+        i hope you stay healthy, keep smiling, and keep chasing your dreams.
+        i'm really wishing and praying that you get accepted through <b>snbp</b> to <b>architecture at ipb</b>. 🤍
+        <br><br>
+        may your dreams slowly come true, step by step.
+        i'm always rooting for you!
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>things alii loves</h2>
+      <div class="food">🍣 sushi lover</div>
+      <div class="food">🥟 dimsum enthusiast</div>
+      <div class="food">🎬 biggest fan of jefri nichol</div>
+    </div>
+
+    <div class="card">
+      <h2>click this ✨</h2>
+      <button onclick="showMessage()">open secret message</button>
+      <div id="secret" class="hidden">
+        nadd loves alii! 💜<br>
+        thank you for being such an amazing person in my life.
+        hopefully someday we can eat sushi and dimsum together 🍣🥟✨
+      </div>
+    </div>
+
+    <footer>
+      made with love by nadd 💜
+    </footer>
+
+  </div>
+
+<script>
+function showMessage() {
+  document.getElementById('secret').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
